@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: kind-aarohi-1a4b3ec7a7-srv
+spec:
+  selector:
+    app: kind-aarohi-1a4b3ec7a7
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
